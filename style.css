@@ -1,0 +1,49 @@
+/* General styles */
+body {
+    font-family: sans-serif;
+    margin: 0;
+}
+
+header {
+    background-color: #f0f0f0;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+main {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+#notes-container {
+    width: 60%;
+}
+
+#chat-container {
+    width: 35%;
+    border: 1px solid #ccc;
+    padding: 20px;
+}
+
+/* Authentication styles */
+#auth-container button {
+    background-color: #4285f4;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+#auth-container div {
+    display: flex;
+    align-items: center;
+}
+
+#auth-container p {
+    margin-right: 10px;
+}

@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FullTask AI Pro - University Notes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>FullTask AI Pro</h1>
+        <nav>
+            <a href="#" data-subject="mathematics">Mathematics</a>
+            <a href="#" data-subject="computer-science">Computer Science</a>
+            <a href="#" data-subject="physics">Physics</a>
+            <a href="#" data-subject="chemistry">Chemistry</a>
+            <a href="#" data-subject="biology">Biology</a>
+        </nav>
+        <div id="auth-container"></div>
+    </header>
+
+    <main>
+        <section id="notes-container">
+        </section>
+
+        <section id="chat-container">
+            <div id="chat-header">
+                <h2>FullTask AI Pro</h2>
+                <p>Your university notes AI chatbot</p>
+            </div>
+            <div id="chat-history"></div>
+            <input type="text" id="chat-input" placeholder="Ask me anything...">
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 FullTask AI Pro</p>
+    </footer>
+
+    <script src="https://www.gstatic.com/firebasejs/9.6.7/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.7/firebase-auth-compat.js"></script>
+
+    <script src="auth.js"></script>
+    <script src="notes.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
