@@ -7,6 +7,7 @@
   # Use https://search.nixos.org/packages to find packages
   packages = [
     pkgs.python311
+    pkgs.vercel-cli
   ];
 
   # Sets environment variables in the workspace
